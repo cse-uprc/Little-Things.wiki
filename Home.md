@@ -15,11 +15,17 @@ User_Id INT _FOREIGN KEY_
 
 
 **Table: Users**
+
 User_Id INT _PRIMARY KEY_
+
 User_Name VARCHAR(20) _NOT NULL_
+
 User_Phrase VARCHAR(20) _NOT NULL_ // catchphrase to get user motivated
 
 **Table: HabitCompletion**
+
 User_Id INT _FOREIGN KEY_
+
 Habit_Id INT _FOREIGN KEY_
+
 *When_Last_Done _TIMESTAMP_*
