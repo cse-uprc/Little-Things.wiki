@@ -28,4 +28,4 @@ User_Id INT _FOREIGN KEY_
 
 Habit_Id INT _FOREIGN KEY_
 
-*When_Last_Done _TIMESTAMP_*
+When_Last_Done _TIMESTAMP_
