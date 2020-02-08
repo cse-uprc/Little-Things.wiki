@@ -29,3 +29,7 @@ User_Id INT _FOREIGN KEY_
 Habit_Id INT _FOREIGN KEY_
 
 When_Last_Done TIMESTAMP
+`
+var client = new MongoClient("mongodb+srv://admin:<password>@conversationstarter-dcvon.gcp.mongodb.net/test?retryWrites=true&w=majority");
+var database = client.GetDatabase("test");
+`
